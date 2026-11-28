@@ -69,3 +69,17 @@ A new skincare brand could explore an opportunity by combining transparent ingre
 ## 9. Disclaimer
 
 This is an independent academic portfolio project and is not affiliated with Foxtale, Minimalist or Plum Goodness.
+
+ ## 10. Project Screenshots
+ <img width="807" height="592" alt="Screenshot 2026-11-28 031234" src="https://github.com/user-attachments/assets/cb0b1c67-5c6e-41d6-b6be-35e028465009" />
+ <img width="596" height="328" alt="Screenshot 2026-11-28 031338" src="https://github.com/user-attachments/assets/d65fd263-5e19-4afe-9641-ef1be84d8044" />
+ <img width="763" height="448" alt="Screenshot 2026-11-28 031320" src="https://github.com/user-attachments/assets/01b41838-d0c1-4bfe-8049-dc195496781e" />
+ <img width="996" height="375" alt="Screenshot 2026-11-28 031404" src="https://github.com/user-attachments/assets/30b5c15b-4dda-499d-a14b-17933194c4f7" />
+ <img width="1095" height="528" alt="Screenshot 2026-11-28 031711" src="https://github.com/user-attachments/assets/398c2f32-9d0a-49d3-9e10-e4d259ecf0a8" />
+
+
+
+ 
+
+
+
